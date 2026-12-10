@@ -4,7 +4,7 @@ An Excel-based retail analytics project exploring 2022 sales, customer demograph
 
 ## Dashboard
 
-![Sales dashboard](images/dashboard.png)
+![Sales dashboard](Images/dashboard.png)
 
 ## Dataset and methodology
 
@@ -27,11 +27,11 @@ An Excel-based retail analytics project exploring 2022 sales, customer demograph
 
 ## Business questions
 
-![Business questions](images/business_questions.png)
+![Business questions](Images/business_questions.png)
 
 ## Key findings and recommendations
 
-![Business insights](images/insights.png)
+![Business insights](Images/insights.png)
 
 - Women contribute approximately 64% of recorded sales; adult women represent 52.39% of order records. Test targeted marketing.
 - Amazon, Myntra and Flipkart account for approximately 80% of records. Evaluate channel profitability before increasing spend.
